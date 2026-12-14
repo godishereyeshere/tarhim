@@ -231,5 +231,31 @@
     $('#opening').append(document.createTextNode(v.text),end);
   });
   $('#read-fatiha').addEventListener('click', () => {stop(); $('#fatiha').showModal();});
+
+  // Dedicated Ayat al-Kursi recitation player.
+  const kursiAudio = $('#kursi-audio');
+  const kursiButton = $('#kursi-listen');
+  const kursiStatus = $('#kursi-status');
+  function kursiState(playing) {
+    kursiButton.querySelector('span').textContent = playing ? 'مکث تلاوت' : 'پخش تلاوت';
+    kursiButton.setAttribute('aria-label', playing ? 'مکث تلاوت آیت‌الکرسی' : 'پخش آیت‌الکرسی');
+    setIcon(kursiButton, playing ? 'pause' : 'play');
+  }
+  kursiButton.addEventListener('click', () => {
+    if (!kursiAudio.paused) { kursiAudio.pause(); return; }
+    kursiStatus.textContent = '';
+    kursiAudio.play().then(() => kursiState(true)).catch(() => {
+      kursiState(false);
+      kursiStatus.textContent = 'پخش صوت در دسترس نیست؛ ممکن است اتصال اینترنت برقرار نباشد یا فایل صوتی موقتاً در دسترس نباشد.';
+    });
+  });
+  kursiAudio.addEventListener('pause', () => kursiState(false));
+  kursiAudio.addEventListener('ended', () => kursiState(false));
+  kursiAudio.addEventListener('error', () => {
+    kursiState(false);
+    kursiStatus.textContent = 'پخش صوت در دسترس نیست؛ لطفاً اتصال اینترنت را بررسی کنید و دوباره تلاش کنید.';
+  });
+
   window.addEventListener('pagehide', stop);
+  window.addEventListener('pagehide', () => kursiAudio.pause());
 })();

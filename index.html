@@ -39,6 +39,7 @@
       <nav id="nav" aria-label="بخش‌های یادمان">
         <a href="#home" aria-current="location">یادبود</a>
         <a href="#quran">تلاوت قرآن</a>
+        <a href="#ayat-al-kursi">آیت‌الکرسی</a>
         <a href="#salawat">صلوات‌شمار</a>
         <a href="#story">روایت زندگی</a>
       </nav>
@@ -66,6 +67,17 @@
       <p class="message" id="audio-status" role="status"></p>
       <audio id="recitation" preload="none"></audio>
     </section>
+    <section id="ayat-al-kursi" class="ayat-card" aria-labelledby="ayat-title">
+      <div class="ayat-inner">
+        <p class="ayat-kicker">ذکری برای آرامش دل</p>
+        <h2 id="ayat-title" class="heading">آیت‌الکرسی</h2>
+        <p class="ayat-reference">سورهٔ بقره، آیهٔ ۲۵۵</p>
+        <p class="arabic ayat-text" lang="ar" dir="rtl">اللَّهُ لَا إِلَٰهَ إِلَّا هُوَ الْحَيُّ الْقَيُّومُ ۚ لَا تَأْخُذُهُ سِنَةٌ وَلَا نَوْمٌ ۚ لَهُ مَا فِي السَّمَاوَاتِ وَمَا فِي الْأَرْضِ ۗ مَنْ ذَا الَّذِي يَشْفَعُ عِنْدَهُ إِلَّا بِإِذْنِهِ ۚ يَعْلَمُ مَا بَيْنَ أَيْدِيهِمْ وَمَا خَلْفَهُمْ ۖ وَلَا يُحِيطُونَ بِشَيْءٍ مِنْ عِلْمِهِ إِلَّا بِمَا شَاءَ ۚ وَسِعَ كُرْسِيُّهُ السَّمَاوَاتِ وَالْأَرْضَ ۖ وَلَا يَئُودُهُ حِفْظُهُمَا ۚ وَهُوَ الْعَلِيُّ الْعَظِيمُ</p>
+        <button type="button" id="kursi-listen" class="btn filled" aria-label="پخش آیت‌الکرسی"><svg class="icon"><use href="#play"/></svg><span>پخش تلاوت</span></button>
+        <p class="message" id="kursi-status" role="status" aria-live="polite"></p>
+        <audio id="kursi-audio" preload="none" src="https://everyayah.com/data/Alafasy_128kbps/002255.mp3"></audio>
+      </div>
+    </section>
     <section id="salawat" aria-labelledby="salawat-title" class="blessing">
       <div class="offer">
         <h2 id="salawat-title" class="heading">صلوات‌شمار</h2>
@@ -91,7 +103,7 @@
         <div class="tree-art" aria-hidden="true"></div>
         <div class="tribute">
           <h2 id="his-life" class="heading">روایت زندگی</h2>
-          <p>وقتی از سعید حرف می‌زنیم، پیش از هر چیز یاد مهربانی‌اش می‌افتیم. برای فرزندش پدری مهربان بود، برای پدر و مادرش فرزندی دلسوز و برای همهٔ ما تکیه‌گاهی که بودنش دلگرممان می‌کرد.</p>
+          <p>وقتی از سعید حرف می‌زنیم، پیش از هر چیز یاد مهربانی‌اش می‌افتیم. برای فرزندانش پدری مهربان بود، برای پدر و مادرش فرزندی دلسوز و برای همهٔ ما تکیه‌گاهی که بودنش دلگرممان می‌کرد.</p>
           <p>حالا دلمان برای ساده‌ترین چیزها تنگ شده؛ برای اینکه صدایش کنیم و یک بار دیگر جوابمان را بدهد.</p>
           <p>سعید جان، هر بار که به یاد تو هوای هم را داریم، انگار هنوز میان مایی.</p>
           <button type="button" class="btn plain" id="read-fatiha" aria-haspopup="dialog"><svg class="icon"><use href="#book-icon"/></svg>خواندن فاتحه</button>
