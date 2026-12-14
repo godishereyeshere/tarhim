@@ -1,0 +1,135 @@
+<!doctype html>
+<html dir="rtl" lang="fa">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#faf8ef">
+  <title>یادمان سعید یوسفی</title>
+  <meta name="description" content="به یاد سعید یوسفی، پدری مهربان و فرزندی دلسوز. برای شادی روحش آیه‌ای از قرآن بخوانیم و صلواتی بفرستیم.">
+  <meta property="og:title" content="یادمان سعید یوسفی">
+  <meta property="og:description" content="در دلِ ما که باشی، دور نیستی.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="assets/yade-saeed.jpg">
+  <link rel="icon" type="image/svg+xml" href="assets/cypress.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="assets/quran.js"></script>
+  <script defer src="memorial.js"></script>
+</head>
+<body>
+  <svg aria-hidden="true" class="symbols" xmlns="http://www.w3.org/2000/svg">
+    <symbol id="share" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 10.5 6.8-4m-6.8 7 6.8 4"/></symbol>
+    <symbol id="menu" viewBox="0 0 24 24"><path d="M3 5h18M3 12h18M9 19h12"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M18 6 6 18"/></symbol>
+    <symbol id="play" viewBox="0 0 24 24"><path d="M6 4.7a1.4 1.4 0 0 1 2.2-1.2l12 7.3a1.4 1.4 0 0 1 0 2.4l-12 7.3A1.4 1.4 0 0 1 6 19.3Z" fill="currentColor" stroke="none"/></symbol>
+    <symbol id="pause" viewBox="0 0 24 24"><path d="M8 5v14m8-14v14" stroke-width="4"/></symbol>
+    <symbol id="refresh" viewBox="0 0 24 24"><path d="M3.5 10A8.6 8.6 0 0 1 18 6l2.5 2.6M20.5 4v4.6h-4.6m4.6 5.4A8.6 8.6 0 0 1 6 18l-2.5-2.6M3.5 20v-4.6h4.6"/></symbol>
+    <symbol id="reset" viewBox="0 0 24 24"><path d="M3.2 5v5h5M3.5 10a8.5 8.5 0 1 1 .2 5"/></symbol>
+    <symbol id="plus" viewBox="0 0 24 24"><path d="M12 4v16M4 12h16"/></symbol>
+    <symbol id="book-icon" viewBox="0 0 24 24"><path d="M12 6C9 4 6 3.5 2 4v14q5-.7 10 2 5-2.7 10-2V4q-5.4-.8-10 2v14"/></symbol>
+    <symbol id="up" viewBox="0 0 24 24"><path d="M12 21V4m-7 7 7-7 7 7"/></symbol>
+    <symbol id="link" viewBox="0 0 24 24"><path d="m9 15 6-6m-4-1 3-3a4.4 4.4 0 1 1 6.2 6.2L17 14m-4 2-3 3a4.4 4.4 0 1 1-6.2-6.2L7 10"/></symbol>
+    <symbol id="download" viewBox="0 0 24 24"><path d="M12 3v12m-5-5 5 5 5-5M4 15v4q0 2 2 2h12q2 0 2-2v-4"/></symbol>
+  </svg>
+  <a class="skip" href="#quran">رفتن به آیه</a>
+  <div class="sky" aria-hidden="true"><div class="haze"></div><div class="hills"></div><img src="assets/birds.svg" alt=""></div>
+  <header class="masthead">
+    <div class="bar">
+      <a class="brand" href="#home" aria-label="یادمان سعید یوسفی"><img src="assets/cypress.svg" width="40" height="54" alt=""><img src="assets/wordmark.svg" width="67" height="43" alt="یادمان"></a>
+      <button type="button" class="round menu-btn" aria-label="فهرست" aria-expanded="false" aria-controls="nav"><svg class="icon"><use href="#menu"/></svg></button>
+      <nav id="nav" aria-label="بخش‌های یادمان">
+        <a href="#home" aria-current="location">یادبود</a>
+        <a href="#quran">تلاوت قرآن</a>
+        <a href="#salawat">صلوات‌شمار</a>
+        <a href="#story">روایت زندگی</a>
+      </nav>
+      <button type="button" class="share-btn btn plain" aria-label="اشتراک‌گذاری یادمان" aria-haspopup="dialog"><svg class="icon"><use href="#share"/></svg><span>اشتراک‌گذاری</span></button>
+    </div>
+  </header>
+  <main>
+    <section id="home" class="hero" aria-labelledby="name">
+      <img class="portrait" width="320" height="246" src="assets/portrait.webp" fetchpriority="high" alt="تصویر زنده‌یاد سعید یوسفی">
+      <h1 id="name"><span class="label">زنده‌یاد</span><img width="314" height="130" src="assets/name.svg" alt="سعید یوسفی"></h1>
+      <p class="motto">در دلِ ما که باشی، دور نیستی.</p>
+    </section>
+    <section id="quran" class="page" aria-label="آیه‌ای از قرآن برای شادی روح سعید یوسفی">
+      <div class="frame" aria-hidden="true"><i></i><i></i><i></i><i></i><img src="assets/book.svg" alt=""></div>
+      <div id="reading" aria-live="polite" aria-atomic="true">
+        <h2 class="ref"><span id="surah"></span><i class="diamond"></i><span id="ayah"></span></h2>
+        <p class="arabic" id="verse" lang="ar" dir="rtl"></p>
+        <p class="translation" id="translation"></p>
+      </div>
+      <noscript>برای نمایش آیه و استفاده از صلوات‌شمار، جاوااسکریپت مرورگر را فعال کنید.</noscript>
+      <div class="verse-actions actions">
+        <button type="button" id="listen" class="btn filled"><svg class="icon"><use href="#play"/></svg><span>پخش تلاوت</span></button>
+        <button type="button" id="another" class="btn plain"><svg class="icon"><use href="#refresh"/></svg>آیهٔ دیگر</button>
+      </div>
+      <p class="message" id="audio-status" role="status"></p>
+      <audio id="recitation" preload="none"></audio>
+    </section>
+    <section id="salawat" aria-labelledby="salawat-title" class="blessing">
+      <div class="offer">
+        <h2 id="salawat-title" class="heading">صلوات‌شمار</h2>
+        <p class="arabic invocation" lang="ar">اللَّهُمَّ صَلِّ عَلَىٰ مُحَمَّدٍ وَآلِ مُحَمَّدٍ</p>
+        <p>برای شادی روح سعید، با هر صلوات یک بار بزنید.</p>
+      </div>
+      <div class="misbaha">
+        <button type="button" id="dial" aria-label="افزودن یک صلوات">
+          <span id="beads" aria-hidden="true"></span>
+          <span class="tally"><output id="count" aria-label="تعداد صلوات" aria-live="polite">۰</output><span>صلوات</span></span>
+        </button>
+      </div>
+      <div class="counter-actions">
+        <div class="actions">
+          <button type="button" id="add" class="btn filled"><svg class="icon"><use href="#plus"/></svg>ثبت صلوات</button>
+          <button type="button" id="reset-btn" class="round" title="صفر کردن شمارنده" aria-label="صفر کردن شمارنده" disabled><svg class="icon"><use href="#reset"/></svg></button>
+        </div>
+        <small id="local-note">تعداد صلوات‌ها در همین مرورگر ذخیره می‌شود.</small>
+      </div>
+    </section>
+    <section id="story" aria-labelledby="his-life" class="story">
+      <div class="story-inner">
+        <div class="tree-art" aria-hidden="true"></div>
+        <div class="tribute">
+          <h2 id="his-life" class="heading">روایت زندگی</h2>
+          <p>وقتی از سعید حرف می‌زنیم، پیش از هر چیز یاد مهربانی‌اش می‌افتیم. برای فرزندانش پدری مهربان بود، برای پدر و مادرش فرزندی دلسوز و برای همهٔ ما تکیه‌گاهی که بودنش دلگرممان می‌کرد.</p>
+          <p>حالا دلمان برای ساده‌ترین چیزها تنگ شده؛ برای اینکه صدایش کنیم و یک بار دیگر جوابمان را بدهد.</p>
+          <p>سعید جان، هر بار که به یاد تو هوای هم را داریم، انگار هنوز میان مایی.</p>
+          <button type="button" class="btn plain" id="read-fatiha" aria-haspopup="dialog"><svg class="icon"><use href="#book-icon"/></svg>خواندن فاتحه</button>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer>
+    <a class="round" href="#home" aria-label="بازگشت به بالای صفحه"><svg class="icon"><use href="#up"/></svg></a>
+    <p>متن قرآن از <a href="https://tanzil.net/" target="_blank" rel="noopener">پروژهٔ تنزیل</a> <span>·</span> ترجمهٔ محمدمهدی فولادوند <span>·</span> تلاوت <a href="https://everyayah.com/" target="_blank" rel="noopener">مشاری العفاسی</a></p>
+  </footer>
+  <dialog id="confirm-reset" aria-labelledby="reset-title">
+    <h2 id="reset-title">شمارنده صفر شود؟</h2>
+    <p>تعداد صلوات‌های ثبت‌شده در این مرورگر پاک می‌شود.</p>
+    <form method="dialog" class="actions">
+      <button autofocus class="btn filled" value="cancel">انصراف</button>
+      <button class="btn plain" id="clear" value="clear">صفر کردن</button>
+    </form>
+  </dialog>
+  <dialog id="share-dialog" aria-labelledby="share-title">
+    <button type="button" class="round dismiss" aria-label="بستن"><svg class="icon"><use href="#close"/></svg></button>
+    <h2 id="share-title">اشتراک‌گذاری یادمان</h2>
+    <img src="assets/yade-saeed.jpg" class="postcard" alt="کارت یادبود سعید یوسفی" width="1200" height="1500" loading="lazy">
+    <div class="actions">
+      <a class="btn filled" href="assets/yade-saeed.jpg" download="Yade-Saeed-Yousefi.jpg"><svg class="icon"><use href="#download"/></svg>ذخیرهٔ تصویر</a>
+      <button type="button" id="share-web" class="btn plain" hidden><svg class="icon"><use href="#share"/></svg>اشتراک‌گذاری</button>
+      <button type="button" id="copy-web" class="btn plain" hidden><svg class="icon"><use href="#link"/></svg>کپی پیوند</button>
+    </div>
+    <p class="message" id="share-status" role="status"></p>
+    <input hidden id="url-text" readonly dir="ltr" aria-label="پیوند یادمان">
+  </dialog>
+  <dialog id="fatiha" aria-labelledby="fatiha-title">
+    <button type="button" class="round dismiss" aria-label="بستن"><svg class="icon"><use href="#close"/></svg></button>
+    <img src="assets/book.svg" width="151" height="38" alt="">
+    <h2 id="fatiha-title">سورهٔ حمد</h2>
+    <p id="opening" lang="ar" class="arabic"></p>
+    <p>خدایا، او را در پناه مهرت آرام بدار.</p>
+    <button type="button" class="btn filled dismiss">بازگشت به یادمان</button>
+  </dialog>
+</body>
+</html>
